@@ -1,0 +1,16 @@
+.npm-cache/
+__pycache__/
+*.py[cod]
+
+*.log
+cloudflared*.log
+server*.log
+tunnel*.log
+
+.DS_Store
+Thumbs.db
+
+frontend/node_modules/
+frontend/dist/
+frontend/vite.err.log
+frontend/vite.out.log
